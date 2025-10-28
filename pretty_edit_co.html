@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pretty Edit Co. — Staging & Design</title>
+  <meta name="description" content="Pretty Edit Co. offers virtual and in-person staging, interior design, and curated styling with a refined black-and-white aesthetic enhanced by pops of color." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .fade-img { transition: opacity .35s ease-in-out; }
+  </style>
+</head>
+<body class="bg-white text-gray-900 antialiased">
+  <header class="bg-white/90 backdrop-blur-md border-b sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-black rounded-xl flex items-center justify-center text-white font-bold">PE</div>
+        <span class="font-semibold text-xl tracking-tight">Pretty Edit Co.</span>
+      </a>
+
+      <nav class="hidden md:flex gap-8 items-center font-medium">
+        <a href="#services" class="hover:text-gray-600 transition">Services</a>
+        <a href="#portfolio" class="hover:text-gray-600 transition">Portfolio</a>
+        <a href="#products" class="hover:text-gray-600 transition">Stages</a>
+        <a href="#about" class="hover:text-gray-600 transition">About</a>
+        <a href="#contact" class="hover:text-gray-600 transition">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#contact" class="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-black text-white font-medium hover:bg-gray-800 transition">Get a Quote</a>
+        <button id="menuBtn" aria-label="Open menu" class="md:hidden p-2 rounded-md">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+      <div class="px-6 py-4 flex flex-col gap-4 font-medium">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#products">Stages</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="max-w-7xl mx-auto px-6 py-20 flex flex-col md:flex-row items-center gap-12">
+      <div class="md:w-6/12">
+        <h1 class="text-5xl md:text-6xl font-extrabold leading-tight text-black">Refined. Minimal. Timeless.</h1>
+        <p class="mt-6 text-lg text-gray-700 max-w-lg">At Pretty Edit Co., we transform spaces through clean design and thoughtful staging — virtually and in person. Modern elegance, white and black with pops of color.</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#contact" class="px-6 py-3 rounded-full bg-black text-white font-semibold shadow hover:bg-gray-800 transition">Start a Project</a>
+          <a href="#portfolio" class="px-6 py-3 rounded-full border border-black text-black font-semibold hover:bg-gray-100 transition">View Our Work</a>
+        </div>
+      </div>
+
+      <div class="md:w-6/12">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+          <img id="heroImg" src="https://via.placeholder.com/1600x900/ffffff/000000?text=Staging+Placeholder" alt="Staging example" class="w-full h-[420px] object-cover fade-img" />
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="bg-gray-50 border-t">
+      <div class="max-w-6xl mx-auto px-6 py-16">
+        <h2 class="text-3xl font-bold text-black">Services</h2>
+        <p class="mt-3 text-gray-700 max-w-2xl">We design and stage spaces to sell, inspire, and captivate — blending style and strategy for modern interiors enhanced by tasteful pops of color.</p>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div class="p-8 rounded-2xl border hover:shadow-lg transition bg-white">
+            <h3 class="text-xl font-semibold">Virtual Staging</h3>
+            <p class="mt-3 text-gray-700">Photorealistic digital design that brings empty rooms to life — no furniture required.</p>
+          </div>
+
+          <div class="p-8 rounded-2xl border hover:shadow-lg transition bg-white">
+            <h3 class="text-xl font-semibold">In-Person Staging</h3>
+            <p class="mt-3 text-gray-700">Hands-on staging with curated furniture and decor to elevate any listing or home.</p>
+          </div>
+
+          <div class="p-8 rounded-2xl border hover:shadow-lg transition bg-white">
+            <h3 class="text-xl font-semibold">Interior Design</h3>
+            <p class="mt-3 text-gray-700">Personalized design services for homes and rentals — minimal, luxurious, and timeless.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold text-black">Our Stages</h2>
+      <p class="mt-3 text-gray-700 max-w-2xl">Explore our signature staging collections — each designed with a unique mood and aesthetic.</p>
+
+      <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="border rounded-2xl overflow-hidden bg-white hover:shadow-lg transition">
+          <img src="https://via.placeholder.com/600x400/cccccc/000000?text=Modern+Monochrome" alt="Modern Monochrome" class="w-full h-56 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold">Modern Monochrome</h3>
+            <p class="mt-2 text-gray-600">Sleek lines, matte finishes, and balanced contrast.</p>
+            <a href="#" class="mt-4 inline-block px-4 py-2 border border-black text-black rounded-full hover:bg-black hover:text-white transition">View Modern Monochrome</a>
+          </div>
+        </div>
+
+        <div class="border rounded-2xl overflow-hidden bg-white hover:shadow-lg transition">
+          <img src="https://via.placeholder.com/600x400/eeeeee/000000?text=Soft+Minimal" alt="Soft Minimal" class="w-full h-56 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold">Soft Minimal</h3>
+            <p class="mt-2 text-gray-600">Calm palettes, light textures, and cozy neutrals.</p>
+            <a href="#" class="mt-4 inline-block px-4 py-2 border border-black text-black rounded-full hover:bg-black hover:text-white transition">View Soft Minimal</a>
+          </div>
+        </div>
+
+        <div class="border rounded-2xl overflow-hidden bg-white hover:shadow-lg transition">
+          <img src="https://via.placeholder.com/600x400/999999/FFFFFF?text=Urban+Loft" alt="Urban Loft" class="w-full h-56 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-semibold">Urban Loft</h3>
+            <p class="mt-2 text-gray-600">Industrial charm with soft black accents and open energy.</p>
+            <a href="#" class="mt-4 inline-block px-4 py-2 border border-black text-black rounded-full hover:bg-black hover:text-white transition">View Urban Loft</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="bg-gray-100 border-t">
+      <div class="max-w-6xl mx-auto px-6 py-16 flex flex-col md:flex-row items-center gap-12">
+        <img src="https://via.placeholder.com/600x400/000000/FFFFFF?text=Rebekah+Founder" alt="Rebekah" class="w-full md:w-1/2 rounded-2xl object-cover shadow-lg" />
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-bold text-black">Meet Rebekah</h2>
+          <p class="mt-4 text-gray-700 leading-relaxed">I’m Rebekah, founder of Pretty Edit Co. My passion is transforming empty or outdated spaces into clean, modern, and unforgettable designs — whether digitally or in person. With a signature white and black with pops of color aesthetic, we make every room feel effortlessly stylish.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="max-w-4xl mx-auto px-6 py-20">
+      <h2 class="text-3xl font-bold text-black">Start Your Project</h2>
+      <p class="mt-3 text-gray-700">Let’s collaborate — virtual or in-person. Share your vision below.</p>
+
+      <form id="contactForm" class="mt-8 grid grid-cols-1 gap-4">
+        <input required name="name" placeholder="Your name" class="px-4 py-3 border rounded-lg" />
+        <input required name="email" type="email" placeholder="Email" class="px-4 py-3 border rounded-lg" />
+        <input name="phone" placeholder="Phone (optional)" class="px-4 py-3 border rounded-lg" />
+        <select name="service" class="px-4 py-3 border rounded-lg">
+          <option>Virtual Staging</option>
+          <option>In-Person Staging</option>
+          <option>Interior Design</option>
+        </select>
+        <textarea name="message" rows="4" placeholder="Project details — number of rooms, style, and timeline" class="px-4 py-3 border rounded-lg"></textarea>
+        <button type="submit" class="mt-4 px-6 py-3 rounded-full bg-black text-white font-semibold hover:bg-gray-800 transition">Send Request</button>
+        <p id="formMsg" class="text-sm text-green-600 hidden">Thanks! Your request was sent (demo).</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-black text-white">
+    <div class="max-w-7xl mx-auto px-6 py-10 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="text-sm">© 2025 Pretty Edit Co. — All rights reserved.</div>
+      <div class="flex gap-6 text-sm">
+        <a href="#" class="hover:text-gray-300">Instagram</a>
+        <a href="#" class="hover:text-gray-300">Pinterest</a>
+        <a href="#" class="hover:text-gray-300">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function(){
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+      }
+
+      const form = document.getElementById('contactForm');
+      const msg = document.getElementById('formMsg');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (msg) msg.classList.remove('hidden');
+          setTimeout(() => { if (msg) msg.classList.add('hidden'); form.reset(); }, 3000);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
